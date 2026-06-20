@@ -1,4 +1,8 @@
-﻿using System;
+﻿// aplikację konsolową w języku C#, która zarządza listą uczniów.
+// Dane są przechowywane w tablicy obiektów klasy Uczen,
+// a przy wyjściu zapisywane do pliku tekstowego
+
+using System;
 using System.IO;
 
 namespace RejestrUczniow
